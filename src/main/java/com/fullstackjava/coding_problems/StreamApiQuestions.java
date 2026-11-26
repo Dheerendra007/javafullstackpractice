@@ -103,6 +103,7 @@ static void findFirstNonRepeatedCharacter() {
     employees.add(new EmployeeData("Rohan", 1000));
     employees.add(new EmployeeData("Rohit", 5000));
     employees.add(new EmployeeData("Rohit", 5000));
+    employees.add(new EmployeeData("Rohit", 5000));
 
 
     
