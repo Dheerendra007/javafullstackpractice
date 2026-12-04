@@ -38,7 +38,7 @@ public class Test implements Runnable {
    Map<String,Long> mMap = mainList.stream().collect(Collectors.groupingBy(Function.identity(), Collectors.toList().toString().length()));
   System.out.println(mMap);
   System.out.println(mMap.entrySet().stream().filter(s->s.getValue()>1).findFirst().orElse(null));
-
+System.out.println(mMap.entrySet().stream().filter(s->s.getValue()>1).findFirst().orElse(null).getKey());
 
     }
 //String str ="Java is a programming language"
