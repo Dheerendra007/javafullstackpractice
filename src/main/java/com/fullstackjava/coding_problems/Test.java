@@ -15,6 +15,7 @@ public class Test {
     List<Integer> mList = List.of(99,98,97,96,95,94,93,92,99,92);
 
     mList.stream().distinct().sorted(java.util.Collections.reverseOrder()).skip(2).findAny().ifPresent(System.out::print);
+    mList.stream().distinct().sorted(java.util.Collections.reverseOrder()).skip(2).findAny().ifPresent(System.out::print);
     
     }
 //String str ="Java is a programming language"
