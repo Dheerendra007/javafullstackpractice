@@ -91,7 +91,6 @@ static void findFirstNonRepeatedCharacter() {
    System.out.println(mMap);
    Character firstNonRepeated = mMap.entrySet().stream().filter(s->s.getValue()==1).findFirst().orElse(null).getKey();
    System.out.println(firstNonRepeated);
-    System.out.println(firstNonRepeated);
 }
 
    
