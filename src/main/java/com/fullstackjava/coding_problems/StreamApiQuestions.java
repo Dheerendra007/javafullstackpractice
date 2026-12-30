@@ -31,12 +31,13 @@ public class StreamApiQuestions {
      // findFirstNonRepeatedCharacter();
       //findEmployeeSecondHighestSalaryStream();
       //findReateWordsAndArangeInOrder();
-      findEmployeeHighestSalaryStream();
+     // findEmployeeHighestSalaryStream();
       //findSecondHighestNumberInArray();
       //findDuplicateElementArray();
       //filterDuplicateElementList();
      // find_1_from_list();
      // reverseString();
+     findMaxSubstringLength();
      //Test
    }
 
@@ -275,6 +276,40 @@ stream function (11, 18, 20, 24, 85, 66, 13) */
    System.out.println("\n Numbers starting with 1: " + result+"\n");
 
 
+ }
+ /*END */
+
+
+   /*Find max lenth of substring
+   Ex : Input: "abcabcbb"
+Output: 3
+   */
+/*START */
+ static void findMaxSubstringLength(){
+
+    String input = "abcabcbbyxzpqr";
+    int maxLength = 0;
+    Set<Character> seen = new HashSet<>();
+    int left = 0;
+
+    for (int right = 0; right < input.length(); right++) {
+        char currentChar = input.charAt(right);
+        System.out.println("\nCurrent Char: " + currentChar + ", Left: " + left + ", Right: " + right);
+        while (seen.contains(currentChar)) {
+         System.out.println("Duplicate found: " + currentChar + ", removing: " + input.charAt(left));
+            seen.remove(input.charAt(left));
+            System.out.println("Updated Seen Set: " + seen);
+            left++;
+        }
+        System.out.println("Adding to Seen Set: " + currentChar);
+        seen.add(currentChar);
+        System.out.println("Updated Seen Set: " + seen);
+        System.out.println("Current Substring: " + input.substring(left, right + 1));
+        maxLength = Math.max(maxLength, right - left + 1);
+         System.out.println("Current Max Length: " + maxLength);
+    }
+
+    System.out.println("Maximum length of substring without repeating characters: " + maxLength);
  }
  /*END */
 
